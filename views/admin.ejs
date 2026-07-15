@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admin</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>STUDENT MANEGEMENT SYSTEM</h1>
+            <a href="/add" class="btn">add new student</a>
+        </div>
+
+        <table class="admin-table">
+            <tr>
+                <th>USN</th>
+                <th>FULLNAME</th>
+                <th>PHOTO</th>
+                <th>EMAIL</th>
+                <th>BRANCH</th>
+                <th>SEM</th>
+                <th>CGPA</th>
+                <th>ACTIONS</th>
+                <th>ADD RESULT</th>
+            </tr>
+            <% data.forEach(i => { %>
+                <tr>
+                    <td><%= i.usn %></td>
+                    <td><%= i.fullname %></td>
+                    <td>
+                        <img src="/photo/<%= i.usn %>" alt="student image">
+                    </td>
+                    <td><%= i.email %></td>
+                    <td><%= i.branch %></td>
+                    <td><%= i.sem %></td>
+                    <td><%= i.cgpa %></td>
+                    <td>
+                        <a href="/edit/<%= i.usn %>" class="btn">edit</a>
+                        <a href="/delete/<%= i.usn %>" class="btn dlt-btn">delete</a>
+                        
+                    </td>
+                    <td>
+                        <a href="/result/<%= i.usn %>" class="btn">add</a>
+                    </td>
+                </tr>
+            <% }) %>
+            
+        </table>
+    </div>
+</body>
+</html>

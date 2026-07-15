@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= student.fullname %></title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="/photo/<%= student.usn %>" width="150">
+            <h2><%= student.usn %></h2>
+            <h2><%= student.fullname %></h2>
+            <h2><%= student.branch %></h2>
+        </div>
+
+        <h2>semester wise result</h2>
+        <div class="sem-grid">
+            <% for(let i=1;i<=8;i++){ %>
+                <a href="/student/result/<%= i %>" class="sem-card">semester <%= i %></a>
+            <% } %>
+        </div>
+
+    </div>
+</body>
+</html>

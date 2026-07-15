@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add result</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Add result of <%= student.fullname %></h2>
+        <h3>USN : <%= student.usn %></h3>
+        <div class="form-card">
+        <form action="/result/<%= student.usn %>" method="post">
+            <label>semester</label>
+            <select name="semester">
+                <option value="1">semester 1</option>
+                <option value="2">semester 2</option>
+                <option value="3">semester 3</option>
+                <option value="4">semester 4</option>
+                <option value="5">semester 5</option>
+                <option value="6">semester 6</option>
+                <option value="7">semester 7</option>
+                <option value="8">semester 8</option>
+            </select>
+            <br><br>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="sub1" placeholder="subject name"></td>
+                    <td><input type="number" name="mark1" placeholder="marks"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="sub2" placeholder="subject name"></td>
+                    <td><input type="number" name="mark2" placeholder="marks"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="sub3" placeholder="subject name"></td>
+                    <td><input type="number" name="mark3" placeholder="marks"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="sub4" placeholder="subject name"></td>
+                    <td><input type="number" name="mark4" placeholder="marks"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="sub5" placeholder="subject name"></td>
+                    <td><input type="number" name="mark5" placeholder="marks"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="sub6" placeholder="subject name"></td>
+                    <td><input type="number" name="mark6" placeholder="marks"></td>
+                </tr>
+            </table>
+
+            <br>
+            <input type="number" step="0.01" name="percentage" placeholder="percentage" required>
+            <input type="number" step="0.01" name="cgpa" placeholder="cgpa" required>
+            <input type="submit" class="submit" placeholder="submit">
+        </form>
+        </div>
+    </div>
+</body>
+</html>

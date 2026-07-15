@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add student</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="form-card">
+        <h2>EDIT RECORD OF <%= student.fullname %></h2>
+        <form action="/edit/<%= student.usn %>" method="post" enctype="multipart/form-data">
+            <input type="text" name="usn" value="<%= student.usn %>" disabled>
+            <input type="text" name="fullname" value="<%= student.fullname %>">
+            <input type="email" name="email" value="<%= student.email %>">
+            <input type="text" name="branch" value="<%= student.branch %>">
+            <input type="number" name="sem" value="<%= student.sem %>">
+            <input type="number" step="0.01" name="cgpa" value="<%= student.cgpa %>">
+            <input type="file" name="photo">
+            <input type="submit" class="submit">
+        </form>
+    </div>
+</body>
+</html>
